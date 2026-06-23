@@ -3,16 +3,19 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Collections.Generic;
 
-namespace UserManagementSystem
+public class UserManager
 {
-    public class UserManager
-    {
-        private List _users = new List();
+    private List<string> _users = new List<string>();
 
-        public void AddUser(string username)
-        {
-            _users.Add(username);
-        }
+    public void AddUser(string username)
+    {
+        _users.Add(username);
+    }
+
+    public bool RemoveUser(string username)
+    {
+        return _users.Remove(username);
     }
 }
